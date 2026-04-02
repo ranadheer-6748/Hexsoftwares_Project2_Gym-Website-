@@ -1,0 +1,110 @@
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+/* Header */
+header {
+    background: black;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: rgb(212, 14, 14);
+    margin: 20px;
+    text-decoration = 
+  <'text-decoration-line'>       ||
+  <'text-decoration-thickness'>  ||
+  <'text-decoration-style'>      ||
+  <'text-decoration-color'>      
+;
+}
+
+/* Sections */
+section {
+    padding: 50px;
+    text-align: center;
+}
+
+/* About */
+#about {
+    background: rgb(211, 211, 211);
+}
+
+#about img {
+    width: 300px;
+    border-radius: 10px;
+}
+
+/* Grid layout */
+.grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* Boxes */
+.box {
+    margin: 20px;
+    padding: 10px;
+    background: white;
+    border-radius: 10px;
+    width: 250px;
+}
+
+.box img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* Section colors */
+#facilities {
+    background: rgb(98, 97, 97);
+}
+
+#services {
+    background: rgb(200, 192, 192);
+}
+
+#plans {
+    background: rgb(94, 95, 94);
+}
+
+/* Cards */
+.card {
+    background: rgb(223, 177, 38);
+    margin: 20px;
+    padding: 20px;
+    display: inline-block;
+    border-radius: 10px;
+    width: 200px;
+}
+
+/* Button */
+button {
+    padding: 10px;
+    background: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: red;
+}
+
+/* Footer */
+footer {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+#about img {
+    width: 300px;
+    border-radius: 10px;
+    display: block;
+    margin: 20px auto;
+}
